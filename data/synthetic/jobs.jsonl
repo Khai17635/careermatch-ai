@@ -1,0 +1,16 @@
+{"family": "design", "lang": "en", "text": "Required: Figma, UI/UX, Prototyping\nPreferred: HTML, CSS", "id": "J00"}
+{"family": "ml", "lang": "vi", "text": "Yêu cầu: Python, học máy, thống kê\nƯu tiên: Scikit-learn, Pandas", "id": "J01"}
+{"family": "operations", "lang": "vi", "text": "Yêu cầu: AWS, Terraform, CI/CD\nƯu tiên: Linux, Git", "id": "J02"}
+{"family": "design", "lang": "vi", "text": "Yêu cầu: Nghiên cứu người dùng, Figma, tạo mẫu\nƯu tiên: Giao tiếp, Agile", "id": "J03"}
+{"family": "frontend", "lang": "vi", "text": "Yêu cầu: JavaScript, Vue, HTML\nƯu tiên: CSS, Figma", "id": "J04"}
+{"family": "data_engineering", "lang": "vi", "text": "Yêu cầu: Airflow, Python, BigQuery\nƯu tiên: dbt, SQL", "id": "J05"}
+{"family": "data_engineering", "lang": "en", "text": "Required: ETL, SQL, Spark\nPreferred: Python, Kafka", "id": "J06"}
+{"family": "frontend", "lang": "en", "text": "Required: TypeScript, React, CSS\nPreferred: HTML, Git", "id": "J07"}
+{"family": "qa", "lang": "vi", "text": "Yêu cầu: Kiểm thử phần mềm, Postman, Playwright\nƯu tiên: JavaScript, SQL", "id": "J08"}
+{"family": "analytics", "lang": "en", "text": "Required: SQL, Tableau, Excel\nPreferred: Statistics, Communication", "id": "J09"}
+{"family": "qa", "lang": "en", "text": "Required: Testing, Selenium, Java\nPreferred: Jira, Git", "id": "J10"}
+{"family": "ml", "lang": "en", "text": "Required: Machine learning, Python, PyTorch\nPreferred: SQL, NLP", "id": "J11"}
+{"family": "backend", "lang": "vi", "text": "Yêu cầu: Java, Spring Boot, REST API\nƯu tiên: SQL, Docker", "id": "J12"}
+{"family": "operations", "lang": "en", "text": "Required: Linux, Docker, Kubernetes\nPreferred: Bash, Terraform", "id": "J13"}
+{"family": "backend", "lang": "en", "text": "Required: Python, FastAPI, PostgreSQL\nPreferred: Docker, Git", "id": "J14"}
+{"family": "analytics", "lang": "vi", "text": "Yêu cầu: Power BI, SQL, Phân tích dữ liệu\nƯu tiên: Excel, Python", "id": "J15"}

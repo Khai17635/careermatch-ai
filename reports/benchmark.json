@@ -1,0 +1,78 @@
+{
+  "synthetic": true,
+  "seed": 1729,
+  "threshold": 50,
+  "k": 3,
+  "queries": 24,
+  "jobs": 16,
+  "platform": "Windows 10 AMD64",
+  "python": "3.12.16",
+  "packages": {
+    "scikit-learn": "1.10.0",
+    "numpy": "2.5.5",
+    "onnxruntime": "1.32.0",
+    "tokenizers": "0.23.3"
+  },
+  "results": [
+    {
+      "method": "keyword",
+      "Precision": 0.9091,
+      "Recall": 0.4167,
+      "F1": 0.5714,
+      "Precision@3": 0.5,
+      "Recall@3": 0.75,
+      "MRR": 0.9792,
+      "NDCG@3": 0.7905,
+      "ms/query": 1.511,
+      "Peak MiB": 106.49
+    },
+    {
+      "method": "tfidf",
+      "Precision": 0.8947,
+      "Recall": 0.3542,
+      "F1": 0.5075,
+      "Precision@3": 0.5556,
+      "Recall@3": 0.8333,
+      "MRR": 1.0,
+      "NDCG@3": 0.8577,
+      "ms/query": 3.552,
+      "Peak MiB": 106.15
+    },
+    {
+      "method": "hybrid",
+      "Precision": 0.9333,
+      "Recall": 0.2917,
+      "F1": 0.4444,
+      "Precision@3": 0.5556,
+      "Recall@3": 0.8333,
+      "MRR": 1.0,
+      "NDCG@3": 0.8577,
+      "ms/query": 3.892,
+      "Peak MiB": 106.74
+    },
+    {
+      "method": "semantic",
+      "Precision": 0.4857,
+      "Recall": 0.7083,
+      "F1": 0.5763,
+      "Precision@3": 0.5556,
+      "Recall@3": 0.8333,
+      "MRR": 0.9167,
+      "NDCG@3": 0.8166,
+      "ms/query": 365.339,
+      "Peak MiB": 592.35
+    },
+    {
+      "method": "hybrid_semantic",
+      "Precision": 0.9474,
+      "Recall": 0.375,
+      "F1": 0.5373,
+      "Precision@3": 0.5556,
+      "Recall@3": 0.8333,
+      "MRR": 0.9792,
+      "NDCG@3": 0.8516,
+      "ms/query": 414.841,
+      "Peak MiB": 592.45
+    }
+  ]
+}

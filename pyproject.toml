@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "careermatch-ai"
+version = "1.0.0"
+license = "MIT"
+description = "Local Vietnamese and English resume matching and skill gap analysis"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "numpy>=1.26,<3", "pandas>=2.2,<3", "scikit-learn>=1.5,<2",
+    "pypdf>=6.6,<7", "defusedxml>=0.7.1", "sqlalchemy>=2.0,<2.1",
+    "fastapi>=0.120,<1", "uvicorn>=0.34,<1", "python-multipart>=0.0.22",
+    "streamlit>=1.53,<2", "plotly>=6,<7", "psutil>=6,<8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "ruff>=0.12", "httpx2>=2.18,<3", "starlette>=1.11,<2", "build>=1.2"]
+semantic = ["onnxruntime>=1.20,<2", "tokenizers>=0.21,<1", "requests>=2.32,<3"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/careermatch"]
+
+[tool.hatch.build.targets.sdist]
+only-include = ["src", "app.py", "evaluation", "tests", "scripts", ".streamlit/config.toml", "README.md", "LICENSE", "data/synthetic", "reports/benchmark.json"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "UP", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
