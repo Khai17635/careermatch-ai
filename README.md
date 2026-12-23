@@ -12,9 +12,11 @@ Compare a resume against your own job descriptions, review the skills behind eac
 
 ## Windows quick start
 
-Use a 64-bit installation of Python 3.12. Run PowerShell in the extracted repository folder. The commands below avoid activation and execution-policy changes.
+Use 64-bit Python 3.12. Clone the repository in PowerShell or open PowerShell in an extracted source ZIP and skip the first two commands.
 
 ```powershell
+git clone https://github.com/Khai17635/careermatch-ai.git
+Set-Location careermatch-ai
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install --upgrade pip
 .\.venv\Scripts\python.exe -m pip install -e ".[dev]"

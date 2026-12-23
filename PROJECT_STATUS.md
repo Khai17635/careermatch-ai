@@ -1,6 +1,6 @@
 # CareerMatch AI development status
 
-**v1.0.0 · Local release prepared · Publication pending owner approval**
+**v1.0.0 · [Source](https://github.com/Khai17635/careermatch-ai/tree/v1.0.0) · [Continuous integration](https://github.com/Khai17635/careermatch-ai/actions)**
 
 | Phase | Delivered | Local verification |
 | --- | --- | --- |
@@ -17,7 +17,7 @@
 - Ruff lint and formatting, dependency consistency, FastAPI TestClient, Streamlit AppTest and local wheel build checked. Set `CAREERMATCH_TEST_MODEL=1` in the shell to include the real inference test after installing the semantic extra and weights.
 - Chrome captured four live dashboard pages in a fresh session. The analyzer was also checked for horizontal page overflow at a 390 px viewport.
 - Reviewed staged paths, text and screenshots for private information, secrets and incomplete implementations. Local environments, credentials, history, original documents, model weights and generated distributions stay out of Git. The only profile data in the repository is fictional.
-- The GitHub workflow is configured for Windows and Linux. Hosted checks and publication require a remote push. No remote results are claimed.
+- GitHub Actions checks Windows and Linux builds. The table above records local results. Check the linked workflow runs for hosted results.
 
 ## Scope and remaining limitations
 
